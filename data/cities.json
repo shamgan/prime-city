@@ -1,0 +1,1944 @@
+{
+  "countries": [
+    {
+      "code": "AF",
+      "name_he": "אפגניסטן",
+      "flag": "🇦🇫",
+      "cities": [
+        { "name_he": "קאבול", "population": 4601789, "year": 2023, "source": "UN" },
+        { "name_he": "קנדהאר", "population": 614118, "year": 2023, "source": "UN" },
+        { "name_he": "הראת", "population": 556205, "year": 2023, "source": "UN" }
+      ]
+    },
+    {
+      "code": "AL",
+      "name_he": "אלבניה",
+      "flag": "🇦🇱",
+      "cities": [
+        { "name_he": "טירנה", "population": 800000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דורס", "population": 115000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ולורה", "population": 100000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "DZ",
+      "name_he": "אלג'יריה",
+      "flag": "🇩🇿",
+      "cities": [
+        { "name_he": "אלג'יר", "population": 3415811, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "והראן", "population": 803329, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קונסטנטין", "population": 448028, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AD",
+      "name_he": "אנדורה",
+      "flag": "🇦🇩",
+      "cities": [
+        { "name_he": "אנדורה לה וייה", "population": 22886, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לס אסקלדס", "population": 15853, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אנדורה לה ווייה", "population": 8035, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AO",
+      "name_he": "אנגולה",
+      "flag": "🇦🇴",
+      "cities": [
+        { "name_he": "לואנדה", "population": 8330000, "year": 2022, "source": "UN" },
+        { "name_he": "הואמבו", "population": 665574, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לובנגו", "population": 600000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AG",
+      "name_he": "אנטיגואה וברבודה",
+      "flag": "🇦🇬",
+      "cities": [
+        { "name_he": "סент ג'ון'ס", "population": 22000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אול סיינטס", "population": 2000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פיגטרי", "population": 1500, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AR",
+      "name_he": "ארגנטינה",
+      "flag": "🇦🇷",
+      "cities": [
+        { "name_he": "בואנוס איירס", "population": 3075646, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קורדובה", "population": 1391000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "רוסריו", "population": 1193605, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AM",
+      "name_he": "ארמניה",
+      "flag": "🇦🇲",
+      "cities": [
+        { "name_he": "ירוואן", "population": 1093485, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גיומרי", "population": 119000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ואנדזור", "population": 80000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AU",
+      "name_he": "אוסטרליה",
+      "flag": "🇦🇺",
+      "cities": [
+        { "name_he": "סידני", "population": 5312000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מלבורן", "population": 5078000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בריסביין", "population": 2560000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AT",
+      "name_he": "אוסטריה",
+      "flag": "🇦🇹",
+      "cities": [
+        { "name_he": "וינה", "population": 1897491, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גראץ", "population": 291072, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לינץ", "population": 204846, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AZ",
+      "name_he": "אזרבייג'ן",
+      "flag": "🇦🇿",
+      "cities": [
+        { "name_he": "באקו", "population": 2286200, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גנג'ה", "population": 335600, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סומגאיט", "population": 341200, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BS",
+      "name_he": "בהאמס",
+      "flag": "🇧🇸",
+      "cities": [
+        { "name_he": "נאסאו", "population": 280000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פריפורט", "population": 55000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מארש הארבור", "population": 6000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BH",
+      "name_he": "בחריין",
+      "flag": "🇧🇭",
+      "cities": [
+        { "name_he": "מנאמה", "population": 157474, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ריפא", "population": 103078, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מחרק", "population": 99463, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BD",
+      "name_he": "בנגלדש",
+      "flag": "🇧🇩",
+      "cities": [
+        { "name_he": "דאקה", "population": 8906000, "year": 2022, "source": "UN" },
+        { "name_he": "צ'יטגונג", "population": 2581000, "year": 2022, "source": "UN" },
+        { "name_he": "ח'ולנה", "population": 664000, "year": 2022, "source": "UN" }
+      ]
+    },
+    {
+      "code": "BB",
+      "name_he": "ברבדוס",
+      "flag": "🇧🇧",
+      "cities": [
+        { "name_he": "ברידג'טאון", "population": 110000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ספייטסטאון", "population": 3500, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אוסטינס", "population": 2000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BY",
+      "name_he": "בלארוס",
+      "flag": "🇧🇾",
+      "cities": [
+        { "name_he": "מינסק", "population": 2009786, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גומל", "population": 480951, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מוגילב", "population": 360800, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BE",
+      "name_he": "בלגיה",
+      "flag": "🇧🇪",
+      "cities": [
+        { "name_he": "בריסל", "population": 1218255, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אנטוורפן", "population": 529247, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גנט", "population": 265086, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BZ",
+      "name_he": "בליז",
+      "flag": "🇧🇿",
+      "cities": [
+        { "name_he": "בליז סיטי", "population": 61461, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סן איגנסיו", "population": 16812, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אורנג' ווק", "population": 15368, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BJ",
+      "name_he": "בנין",
+      "flag": "🇧🇯",
+      "cities": [
+        { "name_he": "קוטונו", "population": 762000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אבומיי-קאלאווי", "population": 385000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פורטו-נובו", "population": 268000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BT",
+      "name_he": "בהוטן",
+      "flag": "🇧🇹",
+      "cities": [
+        { "name_he": "תימפו", "population": 114551, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פונצ'ולינג", "population": 23760, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פארו", "population": 22000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BO",
+      "name_he": "בוליביה",
+      "flag": "🇧🇴",
+      "cities": [
+        { "name_he": "סנטה קרוז דה לה סיירה", "population": 1453549, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לה פאס", "population": 927682, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קוצ'אבמבה", "population": 671000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BA",
+      "name_he": "בוסניה והרצגובינה",
+      "flag": "🇧🇦",
+      "cities": [
+        { "name_he": "סרייבו", "population": 413593, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "באניה לוקה", "population": 185042, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טוזלה", "population": 110979, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BW",
+      "name_he": "בוצואנה",
+      "flag": "🇧🇼",
+      "cities": [
+        { "name_he": "גאבורונה", "population": 269000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פרנציסטאון", "population": 107000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מוצ'ודי", "population": 44815, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BR",
+      "name_he": "ברזיל",
+      "flag": "🇧🇷",
+      "cities": [
+        { "name_he": "סאו פאולו", "population": 12325232, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ריו דה ז'ניירו", "population": 6748000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בלו הוריזונטה", "population": 2521564, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BN",
+      "name_he": "ברוניי",
+      "flag": "🇧🇳",
+      "cities": [
+        { "name_he": "בנדר סרי בגוואן", "population": 100700, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קואלה בליאיט", "population": 67000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סרי בגוואן", "population": 30000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BG",
+      "name_he": "בולגריה",
+      "flag": "🇧🇬",
+      "cities": [
+        { "name_he": "סופיה", "population": 1241675, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פלובדיב", "population": 346893, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "וארנה", "population": 336505, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BF",
+      "name_he": "בורקינה פאסו",
+      "flag": "🇧🇫",
+      "cities": [
+        { "name_he": "וואגדוגו", "population": 2415266, "year": 2022, "source": "UN" },
+        { "name_he": "בובו-דיולאסו", "population": 552338, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קודוגו", "population": 120000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "BI",
+      "name_he": "בורונדי",
+      "flag": "🇧🇮",
+      "cities": [
+        { "name_he": "גיטגה", "population": 133000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בוז'ומבורה", "population": 954000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נגוזי", "population": 39884, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CV",
+      "name_he": "כף ורדה",
+      "flag": "🇨🇻",
+      "cities": [
+        { "name_he": "פריה", "population": 150000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מינדלו", "population": 70468, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סנטה מריה", "population": 18000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KH",
+      "name_he": "קמבודיה",
+      "flag": "🇰🇭",
+      "cities": [
+        { "name_he": "פנום פן", "population": 2281951, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סיאם ריפ", "population": 300000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בטמבנג", "population": 250000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CM",
+      "name_he": "קמרון",
+      "flag": "🇨🇲",
+      "cities": [
+        { "name_he": "דואלה", "population": 3500000, "year": 2022, "source": "UN" },
+        { "name_he": "יאונדה", "population": 3400000, "year": 2022, "source": "UN" },
+        { "name_he": "גרובה", "population": 500000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CA",
+      "name_he": "קנדה",
+      "flag": "🇨🇦",
+      "cities": [
+        { "name_he": "טורונטו", "population": 2930000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מונטריאול", "population": 1762949, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קלגרי", "population": 1336000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CF",
+      "name_he": "הרפובליקה המרכז-אפריקנית",
+      "flag": "🇨🇫",
+      "cities": [
+        { "name_he": "בנגי", "population": 889231, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בימבו", "population": 124176, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מבאיקי", "population": 52000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TD",
+      "name_he": "צ'אד",
+      "flag": "🇹🇩",
+      "cities": [
+        { "name_he": "נג'מנה", "population": 1525000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מונדו", "population": 163000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מאו", "population": 133000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CL",
+      "name_he": "צ'ילה",
+      "flag": "🇨🇱",
+      "cities": [
+        { "name_he": "סנטיאגו", "population": 5614000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ולפאראיסו", "population": 296655, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קונספסיון", "population": 222888, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CN",
+      "name_he": "סין",
+      "flag": "🇨🇳",
+      "cities": [
+        { "name_he": "שנגחאי", "population": 24870895, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בייג'ינג", "population": 21893095, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צ'ונגצ'ינג", "population": 19000000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CO",
+      "name_he": "קולומביה",
+      "flag": "🇨🇴",
+      "cities": [
+        { "name_he": "בוגוטה", "population": 7181469, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מדיין", "population": 2569007, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קאלי", "population": 2227642, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KM",
+      "name_he": "קומורו",
+      "flag": "🇰🇲",
+      "cities": [
+        { "name_he": "מורוני", "population": 62000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מוצמודו", "population": 24000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פומבוני", "population": 14000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CG",
+      "name_he": "קונגו",
+      "flag": "🇨🇬",
+      "cities": [
+        { "name_he": "ברזאויל", "population": 1373000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פוינט-נואר", "population": 1106000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דוליסי", "population": 100000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CD",
+      "name_he": "הרפובליקה הדמוקרטית של קונגו",
+      "flag": "🇨🇩",
+      "cities": [
+        { "name_he": "קינשאסה", "population": 15628085, "year": 2022, "source": "UN" },
+        { "name_he": "לובומבשי", "population": 2172000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מבוג'י-מאיי", "population": 2107000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CR",
+      "name_he": "קוסטה ריקה",
+      "flag": "🇨🇷",
+      "cities": [
+        { "name_he": "סן חוזה", "population": 342000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אלחואלה", "population": 200000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דקוריס", "population": 115000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CI",
+      "name_he": "חוף השנהב",
+      "flag": "🇨🇮",
+      "cities": [
+        { "name_he": "אביג'אן", "population": 5515011, "year": 2022, "source": "UN" },
+        { "name_he": "בואקה", "population": 532950, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דאלואה", "population": 491000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "HR",
+      "name_he": "קרואטיה",
+      "flag": "🇭🇷",
+      "cities": [
+        { "name_he": "זגרב", "population": 814000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ספליט", "population": 178102, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ריאקה", "population": 128624, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CU",
+      "name_he": "קובה",
+      "flag": "🇨🇺",
+      "cities": [
+        { "name_he": "הוואנה", "population": 2141652, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סנטיאגו דה קובה", "population": 555865, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קמאגואי", "population": 347562, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CY",
+      "name_he": "קפריסין",
+      "flag": "🇨🇾",
+      "cities": [
+        { "name_he": "ניקוסיה", "population": 330000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לימסול", "population": 236000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לרנקה", "population": 144000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CZ",
+      "name_he": "צ'כיה",
+      "flag": "🇨🇿",
+      "cities": [
+        { "name_he": "פראג", "population": 1335084, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ברנו", "population": 382405, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אוסטרווה", "population": 284982, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "DK",
+      "name_he": "דנמרק",
+      "flag": "🇩🇰",
+      "cities": [
+        { "name_he": "קופנהגן", "population": 794128, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ארהוס", "population": 285273, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אודנסה", "population": 180760, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "DJ",
+      "name_he": "ג'יבוטי",
+      "flag": "🇩🇯",
+      "cities": [
+        { "name_he": "ג'יבוטי סיטי", "population": 562000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אלי סביח", "population": 50000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דיח'יל", "population": 30000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "DM",
+      "name_he": "דומיניקה",
+      "flag": "🇩🇲",
+      "cities": [
+        { "name_he": "רוסו", "population": 14725, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פורטסמות", "population": 3600, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מארינה", "population": 2000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "DO",
+      "name_he": "הרפובליקה הדומיניקנית",
+      "flag": "🇩🇴",
+      "cities": [
+        { "name_he": "סנטו דומינגו", "population": 3524000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סנטיאגו", "population": 800000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לה רומנה", "population": 245000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "EC",
+      "name_he": "אקוודור",
+      "flag": "🇪🇨",
+      "cities": [
+        { "name_he": "גוויאקיל", "population": 2723665, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קיטו", "population": 1959000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קואנקה", "population": 417632, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "EG",
+      "name_he": "מצרים",
+      "flag": "🇪🇬",
+      "cities": [
+        { "name_he": "קהיר", "population": 10107125, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אלכסנדריה", "population": 5200000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גיזה", "population": 3628062, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SV",
+      "name_he": "אל סלוודור",
+      "flag": "🇸🇻",
+      "cities": [
+        { "name_he": "סן סלוודור", "population": 570000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סויאפנגו", "population": 290000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סנטה אנה", "population": 278000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GQ",
+      "name_he": "גינאה המשוונית",
+      "flag": "🇬🇶",
+      "cities": [
+        { "name_he": "מלאבו", "population": 297000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "באטה", "population": 250000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אנוניאוביג'ה", "population": 20000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ER",
+      "name_he": "אריתריאה",
+      "flag": "🇪🇷",
+      "cities": [
+        { "name_he": "אסמרה", "population": 963000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קרן", "population": 100000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מסאווה", "population": 100000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "EE",
+      "name_he": "אסטוניה",
+      "flag": "🇪🇪",
+      "cities": [
+        { "name_he": "טאלין", "population": 448901, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טארטו", "population": 93687, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נארווה", "population": 54020, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SZ",
+      "name_he": "אסוואטיני",
+      "flag": "🇸🇿",
+      "cities": [
+        { "name_he": "מנזיני", "population": 110537, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מבאבנה", "population": 94874, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ביג בנד", "population": 10000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ET",
+      "name_he": "אתיופיה",
+      "flag": "🇪🇹",
+      "cities": [
+        { "name_he": "אדיס אבבה", "population": 3630000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דירה דאווה", "population": 440000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מקלה", "population": 320000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "FJ",
+      "name_he": "פיג'י",
+      "flag": "🇫🇯",
+      "cities": [
+        { "name_he": "סובה", "population": 93970, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לאוטוקה", "population": 52220, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נאדי", "population": 42000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "FI",
+      "name_he": "פינלנד",
+      "flag": "🇫🇮",
+      "cities": [
+        { "name_he": "הלסינקי", "population": 658457, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אספו", "population": 302631, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טמפרה", "population": 244297, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "FR",
+      "name_he": "צרפת",
+      "flag": "🇫🇷",
+      "cities": [
+        { "name_he": "פריז", "population": 2161000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מרסיי", "population": 868277, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ליון", "population": 522228, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GA",
+      "name_he": "גאבון",
+      "flag": "🇬🇦",
+      "cities": [
+        { "name_he": "ליברוויל", "population": 813000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פור-ז'נטיל", "population": 136000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פרנסויל", "population": 110000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GM",
+      "name_he": "גמביה",
+      "flag": "🇬🇲",
+      "cities": [
+        { "name_he": "בנג'ול", "population": 413397, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סרקונדה", "population": 340000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ברוקמה", "population": 71000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GE",
+      "name_he": "גאורגיה",
+      "flag": "🇬🇪",
+      "cities": [
+        { "name_he": "טביליסי", "population": 1171100, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קוטאיסי", "population": 143000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "באתומי", "population": 155000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "DE",
+      "name_he": "גרמניה",
+      "flag": "🇩🇪",
+      "cities": [
+        { "name_he": "ברלין", "population": 3677472, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "המבורג", "population": 1853935, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מינכן", "population": 1487708, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GH",
+      "name_he": "גאנה",
+      "flag": "🇬🇭",
+      "cities": [
+        { "name_he": "אקרה", "population": 2514000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קומאסי", "population": 3178950, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סקונדי-טקורדי", "population": 369000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GR",
+      "name_he": "יוון",
+      "flag": "🇬🇷",
+      "cities": [
+        { "name_he": "אתונה", "population": 3154000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סלוניקי", "population": 824676, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פטראס", "population": 213984, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GD",
+      "name_he": "גרנדה",
+      "flag": "🇬🇩",
+      "cities": [
+        { "name_he": "סנט ג'ורג'ס", "population": 36000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גוויאבה", "population": 3000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ויקטוריה", "population": 2300, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GT",
+      "name_he": "גואטמלה",
+      "flag": "🇬🇹",
+      "cities": [
+        { "name_he": "גואטמלה סיטי", "population": 997000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מיקסקו", "population": 473000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "וילה נואבה", "population": 615000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GN",
+      "name_he": "גינאה",
+      "flag": "🇬🇳",
+      "cities": [
+        { "name_he": "קונאקרי", "population": 1900000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נזרקורה", "population": 200000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קינדיה", "population": 120000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GW",
+      "name_he": "גינאה-ביסאו",
+      "flag": "🇬🇼",
+      "cities": [
+        { "name_he": "ביסאו", "population": 492004, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גאבו", "population": 15000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מנסוא", "population": 12000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GY",
+      "name_he": "גיאנה",
+      "flag": "🇬🇾",
+      "cities": [
+        { "name_he": "ג'ורג'טאון", "population": 235000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לינדן", "population": 44690, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ניו-אמסטרדם", "population": 35000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "HT",
+      "name_he": "האיטי",
+      "flag": "🇭🇹",
+      "cities": [
+        { "name_he": "פורט או פרנס", "population": 1234414, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קאפ-איישן", "population": 400000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גונאיב", "population": 324000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "HN",
+      "name_he": "הונדורס",
+      "flag": "🇭🇳",
+      "cities": [
+        { "name_he": "טגוסיגלפה", "population": 1126534, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סן פדרו סולה", "population": 638000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צ'ולוטקה", "population": 185000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "HU",
+      "name_he": "הונגריה",
+      "flag": "🇭🇺",
+      "cities": [
+        { "name_he": "בודפשט", "population": 1752286, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דברצן", "population": 202214, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מישקולץ", "population": 155480, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IS",
+      "name_he": "איסלנד",
+      "flag": "🇮🇸",
+      "cities": [
+        { "name_he": "רייקיאוויק", "population": 131136, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קופאבוגור", "population": 37607, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "האפנרפיורדור", "population": 29799, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IN",
+      "name_he": "הודו",
+      "flag": "🇮🇳",
+      "cities": [
+        { "name_he": "מומבאי", "population": 20667656, "year": 2022, "source": "UN" },
+        { "name_he": "דלהי", "population": 16314838, "year": 2022, "source": "UN" },
+        { "name_he": "בנגלור", "population": 8443675, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ID",
+      "name_he": "אינדונזיה",
+      "flag": "🇮🇩",
+      "cities": [
+        { "name_he": "ג'קרטה", "population": 10560000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סורבאיה", "population": 2874699, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בנדונג", "population": 2490622, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IR",
+      "name_he": "איראן",
+      "flag": "🇮🇷",
+      "cities": [
+        { "name_he": "טהרן", "population": 9259009, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "משהד", "population": 3430000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אספהאן", "population": 2243249, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IQ",
+      "name_he": "עיראק",
+      "flag": "🇮🇶",
+      "cities": [
+        { "name_he": "בגדד", "population": 7665292, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בצרה", "population": 2600000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מוסול", "population": 1800000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IE",
+      "name_he": "אירלנד",
+      "flag": "🇮🇪",
+      "cities": [
+        { "name_he": "דבלין", "population": 1173179, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קורק", "population": 210000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לימריק", "population": 100000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IL",
+      "name_he": "ישראל",
+      "flag": "🇮🇱",
+      "cities": [
+        { "name_he": "ירושלים", "population": 970000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "תל אביב-יפו", "population": 460000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חיפה", "population": 285000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "IT",
+      "name_he": "איטליה",
+      "flag": "🇮🇹",
+      "cities": [
+        { "name_he": "רומא", "population": 2873494, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מילאנו", "population": 1366180, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נאפולי", "population": 909048, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "JM",
+      "name_he": "ג'מייקה",
+      "flag": "🇯🇲",
+      "cities": [
+        { "name_he": "קינגסטון", "population": 586000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פורטמור", "population": 102000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ספניש טאון", "population": 147152, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "JP",
+      "name_he": "יפן",
+      "flag": "🇯🇵",
+      "cities": [
+        { "name_he": "טוקיו", "population": 13960000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "יוקוהמה", "population": 3757630, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אוסקה", "population": 2752412, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "JO",
+      "name_he": "ירדן",
+      "flag": "🇯🇴",
+      "cities": [
+        { "name_he": "עמאן", "population": 4007526, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "זרקא", "population": 635160, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אירביד", "population": 307480, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KZ",
+      "name_he": "קזחסטן",
+      "flag": "🇰🇿",
+      "cities": [
+        { "name_he": "אלמאטי", "population": 1977011, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אסטנה", "population": 1136000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "שימקנט", "population": 1002000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KE",
+      "name_he": "קניה",
+      "flag": "🇰🇪",
+      "cities": [
+        { "name_he": "נירובי", "population": 4397073, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מומבסה", "population": 1208333, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קיסומו", "population": 600000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KI",
+      "name_he": "קיריבאטי",
+      "flag": "🇰🇮",
+      "cities": [
+        { "name_he": "טאראווה הדרומית", "population": 63017, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בטיאו", "population": 15000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ביקנביו", "population": 6000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KP",
+      "name_he": "קוריאה הצפונית",
+      "flag": "🇰🇵",
+      "cities": [
+        { "name_he": "פיונגיאנג", "population": 3255388, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חמהונג", "population": 768551, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צ'ונג'ין", "population": 627000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KR",
+      "name_he": "קוריאה הדרומית",
+      "flag": "🇰🇷",
+      "cities": [
+        { "name_he": "סיאול", "population": 9776000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בוסאן", "population": 3413841, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אינצ'און", "population": 2628000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KW",
+      "name_he": "כווית",
+      "flag": "🇰🇼",
+      "cities": [
+        { "name_he": "עיר כווית", "population": 2989000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חוולי", "population": 164000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סלמיה", "population": 147000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KG",
+      "name_he": "קירגיזסטן",
+      "flag": "🇰🇬",
+      "cities": [
+        { "name_he": "בישקק", "population": 1074075, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אוש", "population": 281900, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ג'ללאבאד", "population": 101500, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LA",
+      "name_he": "לאוס",
+      "flag": "🇱🇦",
+      "cities": [
+        { "name_he": "ויינטיאן", "population": 948477, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לואנג פרבאנג", "population": 104694, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פאקסה", "population": 88332, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LV",
+      "name_he": "לטביה",
+      "flag": "🇱🇻",
+      "cities": [
+        { "name_he": "ריגה", "population": 605802, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דאוגבפילס", "population": 80604, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "יילגאווה", "population": 55949, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LB",
+      "name_he": "לבנון",
+      "flag": "🇱🇧",
+      "cities": [
+        { "name_he": "ביירות", "population": 2424000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טריפולי", "population": 500000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צידון", "population": 163554, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LS",
+      "name_he": "לסוטו",
+      "flag": "🇱🇸",
+      "cities": [
+        { "name_he": "מאסרו", "population": 330760, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טייאטייאנג", "population": 48869, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מאפוטנג", "population": 27951, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LR",
+      "name_he": "ליבריה",
+      "flag": "🇱🇷",
+      "cities": [
+        { "name_he": "מונרוביה", "population": 1010970, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גברנגה", "population": 34000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "הארפר", "population": 32000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LY",
+      "name_he": "לוב",
+      "flag": "🇱🇾",
+      "cities": [
+        { "name_he": "טריפולי", "population": 1165000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בנגזי", "population": 694153, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מיסרטה", "population": 386904, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LI",
+      "name_he": "ליכטנשטיין",
+      "flag": "🇱🇮",
+      "cities": [
+        { "name_he": "שאן", "population": 5748, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ואדוז", "population": 5599, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טריזן", "population": 5000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LT",
+      "name_he": "ליטא",
+      "flag": "🇱🇹",
+      "cities": [
+        { "name_he": "וילנה", "population": 580020, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קאונס", "population": 289380, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קלייפדה", "population": 149843, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LU",
+      "name_he": "לוקסמבורג",
+      "flag": "🇱🇺",
+      "cities": [
+        { "name_he": "לוקסמבורג סיטי", "population": 128514, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אש-סור-אלזט", "population": 37200, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דיפרדאנג", "population": 27000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MG",
+      "name_he": "מדגסקר",
+      "flag": "🇲🇬",
+      "cities": [
+        { "name_he": "אנטנאנריבו", "population": 1391433, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טואמסינה", "population": 206373, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אנצירבה", "population": 195000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MW",
+      "name_he": "מלאווי",
+      "flag": "🇲🇼",
+      "cities": [
+        { "name_he": "בלנטייר", "population": 1056269, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לילונגווה", "population": 989318, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מזוזו", "population": 248000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MY",
+      "name_he": "מלזיה",
+      "flag": "🇲🇾",
+      "cities": [
+        { "name_he": "קואלה לומפור", "population": 1982112, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קלאנג", "population": 879867, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גאורג'טאון", "population": 780964, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MV",
+      "name_he": "מלדיביים",
+      "flag": "🇲🇻",
+      "cities": [
+        { "name_he": "מאלה", "population": 133412, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אדו", "population": 3000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פוואמולה", "population": 12400, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ML",
+      "name_he": "מאלי",
+      "flag": "🇲🇱",
+      "cities": [
+        { "name_he": "במאקו", "population": 2713000, "year": 2022, "source": "UN" },
+        { "name_he": "סיקאסו", "population": 225753, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קולו", "population": 181000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MT",
+      "name_he": "מלטה",
+      "flag": "🇲🇹",
+      "cities": [
+        { "name_he": "ביר קרקארה", "population": 30000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מוסטה", "population": 22000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ולטה", "population": 5800, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MH",
+      "name_he": "איי מרשל",
+      "flag": "🇲🇭",
+      "cities": [
+        { "name_he": "מאג'ורו", "population": 28000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אבאי", "population": 10000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ג'אלוויט", "population": 2000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MR",
+      "name_he": "מאוריטניה",
+      "flag": "🇲🇷",
+      "cities": [
+        { "name_he": "נואקשוט", "population": 1205000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נואדיבו", "population": 118000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "רוסו", "population": 60000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MU",
+      "name_he": "מאוריציוס",
+      "flag": "🇲🇺",
+      "cities": [
+        { "name_he": "פורט לואי", "population": 149194, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בו-בסן", "population": 104000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ואקואה-פניקס", "population": 108000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MX",
+      "name_he": "מקסיקו",
+      "flag": "🇲🇽",
+      "cities": [
+        { "name_he": "מקסיקו סיטי", "population": 9209944, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אקפולקו", "population": 918000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אקוודאלחארה", "population": 1385629, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "FM",
+      "name_he": "מיקרונזיה",
+      "flag": "🇫🇲",
+      "cities": [
+        { "name_he": "פליקיר", "population": 7000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ווינו", "population": 5000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קולוניה", "population": 5000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MD",
+      "name_he": "מולדובה",
+      "flag": "🇲🇩",
+      "cities": [
+        { "name_he": "קישינב", "population": 492000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טירספול", "population": 125000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בלץ", "population": 120000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MC",
+      "name_he": "מונקו",
+      "flag": "🇲🇨",
+      "cities": [
+        { "name_he": "מונטה קרלו", "population": 18000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מונקו וויל", "population": 3000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לה קונדמין", "population": 4000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MN",
+      "name_he": "מונגוליה",
+      "flag": "🇲🇳",
+      "cities": [
+        { "name_he": "אולן-באטור", "population": 1380000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ארדנט", "population": 90000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צ'ויבאלסאן", "population": 40000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ME",
+      "name_he": "מונטנגרו",
+      "flag": "🇲🇪",
+      "cities": [
+        { "name_he": "פודגוריצה", "population": 177556, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ניקשיץ'", "population": 72443, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פלאב", "population": 20000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MA",
+      "name_he": "מרוקו",
+      "flag": "🇲🇦",
+      "cities": [
+        { "name_he": "קזבלנקה", "population": 3752000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "רבאט", "population": 1932000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פס", "population": 1150000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MZ",
+      "name_he": "מוזמביק",
+      "flag": "🇲🇿",
+      "cities": [
+        { "name_he": "מאפוטו", "population": 1101170, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מטולה", "population": 885000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נמפולה", "population": 743125, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MM",
+      "name_he": "מיאנמר",
+      "flag": "🇲🇲",
+      "cities": [
+        { "name_he": "יאנגון", "population": 5429000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מנדלאי", "population": 1225553, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נייפידו", "population": 1160000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NA",
+      "name_he": "נמיביה",
+      "flag": "🇳🇦",
+      "cities": [
+        { "name_he": "וינדהוק", "population": 431000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ראנטמונד", "population": 110000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ואלוויס ביי", "population": 94000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NR",
+      "name_he": "נאורו",
+      "flag": "🇳🇷",
+      "cities": [
+        { "name_he": "יארן", "population": 1100, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מנן", "population": 700, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דניגומודו", "population": 600, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NP",
+      "name_he": "נפאל",
+      "flag": "🇳🇵",
+      "cities": [
+        { "name_he": "קטמנדו", "population": 1442271, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פוקרה", "population": 460000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בירטגנג'", "population": 239382, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NL",
+      "name_he": "הולנד",
+      "flag": "🇳🇱",
+      "cities": [
+        { "name_he": "אמסטרדם", "population": 921402, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "רוטרדם", "population": 651157, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "האג", "population": 548320, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NZ",
+      "name_he": "ניו זילנד",
+      "flag": "🇳🇿",
+      "cities": [
+        { "name_he": "אוקלנד", "population": 1628900, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "וולינגטון", "population": 215900, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "כריסטצ'רץ'", "population": 404500, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NI",
+      "name_he": "ניקרגואה",
+      "flag": "🇳🇮",
+      "cities": [
+        { "name_he": "מנגואה", "population": 1048134, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לאון", "population": 206264, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מסאיה", "population": 140000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NE",
+      "name_he": "ניז'ר",
+      "flag": "🇳🇪",
+      "cities": [
+        { "name_he": "ניאמיי", "population": 1295000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "זינדר", "population": 322000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מראדי", "population": 267000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NG",
+      "name_he": "ניגריה",
+      "flag": "🇳🇬",
+      "cities": [
+        { "name_he": "לגוס", "population": 9000000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קנו", "population": 3848885, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "איבאדאן", "population": 3649000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "MK",
+      "name_he": "מקדוניה הצפונית",
+      "flag": "🇲🇰",
+      "cities": [
+        { "name_he": "סקופיה", "population": 544086, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ביטולה", "population": 95385, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קומנובו", "population": 76272, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "NO",
+      "name_he": "נורווגיה",
+      "flag": "🇳🇴",
+      "cities": [
+        { "name_he": "אוסלו", "population": 702543, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ברגן", "population": 284143, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טרונדהיים", "population": 207595, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "OM",
+      "name_he": "עומאן",
+      "flag": "🇴🇲",
+      "cities": [
+        { "name_he": "מסקט", "population": 1421409, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סלאלה", "population": 163140, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סוהאר", "population": 108000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PK",
+      "name_he": "פקיסטן",
+      "flag": "🇵🇰",
+      "cities": [
+        { "name_he": "קראצ'י", "population": 14910352, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לאהור", "population": 11126285, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פייסלאבד", "population": 3640000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PW",
+      "name_he": "פאלאו",
+      "flag": "🇵🇼",
+      "cities": [
+        { "name_he": "קורור", "population": 11444, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מלקאל", "population": 3000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קלביט", "population": 2000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PA",
+      "name_he": "פנמה",
+      "flag": "🇵🇦",
+      "cities": [
+        { "name_he": "פנמה סיטי", "population": 880691, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סן מיגליטו", "population": 380000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קולון", "population": 80000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PG",
+      "name_he": "פפואה גינאה החדשה",
+      "flag": "🇵🇬",
+      "cities": [
+        { "name_he": "פורט מורסבי", "population": 383000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לאה", "population": 80000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מאדאנג", "population": 50000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PY",
+      "name_he": "פרגוואי",
+      "flag": "🇵🇾",
+      "cities": [
+        { "name_he": "אסונסיון", "population": 525294, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סיודד דל אסטה", "population": 387000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סן לורנסו", "population": 278000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PE",
+      "name_he": "פרו",
+      "flag": "🇵🇪",
+      "cities": [
+        { "name_he": "לימה", "population": 9674755, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ארקיפה", "population": 869351, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טרוחיו", "population": 800000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PH",
+      "name_he": "הפיליפינים",
+      "flag": "🇵🇭",
+      "cities": [
+        { "name_he": "קזון סיטי", "population": 2960048, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מנילה", "population": 1846513, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דאבאו", "population": 1776949, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PL",
+      "name_he": "פולין",
+      "flag": "🇵🇱",
+      "cities": [
+        { "name_he": "ורשה", "population": 1862345, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קרקוב", "population": 800653, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לודז'", "population": 665283, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "PT",
+      "name_he": "פורטוגל",
+      "flag": "🇵🇹",
+      "cities": [
+        { "name_he": "ליסבון", "population": 545796, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פורטו", "population": 249633, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אמדורה", "population": 225000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "QA",
+      "name_he": "קטאר",
+      "flag": "🇶🇦",
+      "cities": [
+        { "name_he": "דוחה", "population": 956457, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אל ראיאן", "population": 780000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אל ווקרה", "population": 263000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "RO",
+      "name_he": "רומניה",
+      "flag": "🇷🇴",
+      "cities": [
+        { "name_he": "בוקרשט", "population": 1803425, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קלוז'-נאפוקה", "population": 321687, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טימישוארה", "population": 319279, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "RU",
+      "name_he": "רוסיה",
+      "flag": "🇷🇺",
+      "cities": [
+        { "name_he": "מוסקבה", "population": 12506468, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סנקט פטרבורג", "population": 5601000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נובוסיבירסק", "population": 1633000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "RW",
+      "name_he": "רואנדה",
+      "flag": "🇷🇼",
+      "cities": [
+        { "name_he": "קיגאלי", "population": 1132686, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גיטאמה", "population": 88000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בוטארה", "population": 75000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "KN",
+      "name_he": "סנט קיטס ונוויס",
+      "flag": "🇰🇳",
+      "cities": [
+        { "name_he": "בסטר", "population": 13000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צ'ארלסטאון", "population": 1700, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דיאפ ביי", "population": 1000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LC",
+      "name_he": "סנט לוסיה",
+      "flag": "🇱🇨",
+      "cities": [
+        { "name_he": "קאסטריס", "population": 22000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מיקוד", "population": 16000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ויו פורט", "population": 5000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "VC",
+      "name_he": "סנט וינסנט והגרנדינות",
+      "flag": "🇻🇨",
+      "cities": [
+        { "name_he": "קינגסטאון", "population": 27000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לייאו", "population": 2000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ביאביו", "population": 1800, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "WS",
+      "name_he": "סמואה",
+      "flag": "🇼🇸",
+      "cities": [
+        { "name_he": "אפיה", "population": 36735, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לוגינו", "population": 8000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פאלאולו", "population": 5000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SM",
+      "name_he": "סן מרינו",
+      "flag": "🇸🇲",
+      "cities": [
+        { "name_he": "סן מרינו", "population": 4028, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סרראוולה", "population": 11000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דומניאנו", "population": 3000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ST",
+      "name_he": "סאו טומה ופרינסיפה",
+      "flag": "🇸🇹",
+      "cities": [
+        { "name_he": "סאו טומה", "population": 90112, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טריינדדה", "population": 6000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סנטו אנטוניו", "population": 1500, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SA",
+      "name_he": "ערב הסעודית",
+      "flag": "🇸🇦",
+      "cities": [
+        { "name_he": "ריאד", "population": 7676654, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ג'דה", "population": 4780740, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מכה", "population": 2385509, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SN",
+      "name_he": "סנגל",
+      "flag": "🇸🇳",
+      "cities": [
+        { "name_he": "דאקאר", "population": 3137196, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טובה", "population": 500000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "תיאס", "population": 400000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "RS",
+      "name_he": "סרביה",
+      "flag": "🇷🇸",
+      "cities": [
+        { "name_he": "בלגרד", "population": 1688667, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נוביסאד", "population": 277522, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ניש", "population": 260237, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SC",
+      "name_he": "סיישל",
+      "flag": "🇸🇨",
+      "cities": [
+        { "name_he": "ויקטוריה", "population": 26450, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אוהרן", "population": 5000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בו ואלון", "population": 4000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SL",
+      "name_he": "סיירה לאון",
+      "flag": "🇸🇱",
+      "cities": [
+        { "name_he": "פריטאון", "population": 1050000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בו", "population": 174354, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קנמה", "population": 121000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SG",
+      "name_he": "סינגפור",
+      "flag": "🇸🇬",
+      "cities": [
+        { "name_he": "סינגפור", "population": 5637022, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ג'ורונג איסט", "population": 300000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "וודלנדס", "population": 260000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SK",
+      "name_he": "סלובקיה",
+      "flag": "🇸🇰",
+      "cities": [
+        { "name_he": "ברטיסלווה", "population": 475503, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קושיצה", "population": 238593, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פרשוב", "population": 88072, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SI",
+      "name_he": "סלובניה",
+      "flag": "🇸🇮",
+      "cities": [
+        { "name_he": "ליובליאנה", "population": 295504, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מריבור", "population": 95171, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צלייה", "population": 49767, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SB",
+      "name_he": "איי שלמה",
+      "flag": "🇸🇧",
+      "cities": [
+        { "name_he": "הוניארה", "population": 84520, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גיזו", "population": 7000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אוקי", "population": 3000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SO",
+      "name_he": "סומליה",
+      "flag": "🇸🇴",
+      "cities": [
+        { "name_he": "מוגדישו", "population": 2120000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "הרגיסה", "population": 1200000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בוסאסו", "population": 740000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ZA",
+      "name_he": "דרום אפריקה",
+      "flag": "🇿🇦",
+      "cities": [
+        { "name_he": "יוהנסבורג", "population": 957441, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קייפ טאון", "population": 4618000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דרבן", "population": 595061, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SS",
+      "name_he": "דרום סודן",
+      "flag": "🇸🇸",
+      "cities": [
+        { "name_he": "ג'ובה", "population": 400000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "וואו", "population": 130000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מלקל", "population": 100000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ES",
+      "name_he": "ספרד",
+      "flag": "🇪🇸",
+      "cities": [
+        { "name_he": "מדריד", "population": 3332000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ברצלונה", "population": 1636762, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ולנסיה", "population": 791413, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "LK",
+      "name_he": "סרי לנקה",
+      "flag": "🇱🇰",
+      "cities": [
+        { "name_he": "קולומבו", "population": 752993, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דהיוולה-מאונט לאביניה", "population": 245974, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מוראטוווה", "population": 208296, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SD",
+      "name_he": "סודן",
+      "flag": "🇸🇩",
+      "cities": [
+        { "name_he": "חרטום", "population": 7282000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אומדורמן", "population": 2000000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חרטום הצפונית", "population": 1000000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SR",
+      "name_he": "סורינאם",
+      "flag": "🇸🇷",
+      "cities": [
+        { "name_he": "פרמריבו", "population": 240924, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ניו ניקרי", "population": 37000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לליידורפ", "population": 26000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SE",
+      "name_he": "שוודיה",
+      "flag": "🇸🇪",
+      "cities": [
+        { "name_he": "שטוקהולם", "population": 978770, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גטבורג", "population": 590580, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מלמו", "population": 347949, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "CH",
+      "name_he": "שווייץ",
+      "flag": "🇨🇭",
+      "cities": [
+        { "name_he": "ציריך", "population": 434335, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ג'נווה", "population": 203856, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בזל", "population": 178120, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "SY",
+      "name_he": "סוריה",
+      "flag": "🇸🇾",
+      "cities": [
+        { "name_he": "דמשק", "population": 2392000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חלב", "population": 1602264, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חומס", "population": 775000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TW",
+      "name_he": "טייוואן",
+      "flag": "🇹🇼",
+      "cities": [
+        { "name_he": "ניו טייפה", "population": 4048000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טייפה", "population": 2646204, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קאוסיונג", "population": 2773533, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TJ",
+      "name_he": "טג'יקיסטן",
+      "flag": "🇹🇯",
+      "cities": [
+        { "name_he": "דושנבה", "population": 863400, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חוג'נד", "population": 181600, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קוליאב", "population": 105400, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TZ",
+      "name_he": "טנזניה",
+      "flag": "🇹🇿",
+      "cities": [
+        { "name_he": "דאר א-סלאאם", "population": 7405000, "year": 2022, "source": "UN" },
+        { "name_he": "מוואנזה", "population": 1004000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ג'ינג'ה", "population": 500000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TH",
+      "name_he": "תאילנד",
+      "flag": "🇹🇭",
+      "cities": [
+        { "name_he": "בנגקוק", "population": 10539000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נונתהבורי", "population": 270000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פאק קרט", "population": 181000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TL",
+      "name_he": "טימור-לסטה",
+      "flag": "🇹🇱",
+      "cities": [
+        { "name_he": "דילי", "population": 281000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "באוקאו", "population": 14000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מאנאטוטו", "population": 5000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TG",
+      "name_he": "טוגו",
+      "flag": "🇹🇬",
+      "cities": [
+        { "name_he": "לומה", "population": 1897000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סוקודה", "population": 113000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קארה", "population": 95000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TO",
+      "name_he": "טונגה",
+      "flag": "🇹🇴",
+      "cities": [
+        { "name_he": "נוקואלופה", "population": 24061, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נייאפה", "population": 4000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פנגאי", "population": 3000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TT",
+      "name_he": "טרינידד וטובגו",
+      "flag": "🇹🇹",
+      "cities": [
+        { "name_he": "צ'גואנס", "population": 83516, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פורט אוף ספיין", "population": 37074, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סן פרננדו", "population": 48838, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TN",
+      "name_he": "תוניסיה",
+      "flag": "🇹🇳",
+      "cities": [
+        { "name_he": "תוניס", "population": 693210, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ספאקס", "population": 330440, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סוסה", "population": 271428, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TR",
+      "name_he": "טורקיה",
+      "flag": "🇹🇷",
+      "cities": [
+        { "name_he": "איסטנבול", "population": 15840900, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אנקרה", "population": 5747325, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "איזמיר", "population": 4367251, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TM",
+      "name_he": "טורקמניסטן",
+      "flag": "🇹🇲",
+      "cities": [
+        { "name_he": "אשגבט", "population": 1031992, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "טורקמנאבאט", "population": 234817, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דשאגוז", "population": 166500, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "TV",
+      "name_he": "טובאלו",
+      "flag": "🇹🇻",
+      "cities": [
+        { "name_he": "פונאפוטי", "population": 6320, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ואיאקו", "population": 800, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אסאו", "population": 700, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "UG",
+      "name_he": "אוגנדה",
+      "flag": "🇺🇬",
+      "cities": [
+        { "name_he": "קמפאלה", "population": 3628000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "גולו", "population": 152276, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לירה", "population": 135000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "UA",
+      "name_he": "אוקראינה",
+      "flag": "🇺🇦",
+      "cities": [
+        { "name_he": "קייב", "population": 2952301, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "חרקיב", "population": 1433886, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אודסה", "population": 1010783, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "AE",
+      "name_he": "איחוד האמירויות",
+      "flag": "🇦🇪",
+      "cities": [
+        { "name_he": "דובאי", "population": 3478300, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "אבו דאבי", "population": 1500000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "שרג'ה", "population": 1400000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "GB",
+      "name_he": "בריטניה",
+      "flag": "🇬🇧",
+      "cities": [
+        { "name_he": "לונדון", "population": 8799800, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ברמינגהם", "population": 1141816, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לידס", "population": 812000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "US",
+      "name_he": "ארצות הברית",
+      "flag": "🇺🇸",
+      "cities": [
+        { "name_he": "ניו יורק", "population": 8336817, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לוס אנג'לס", "population": 3979576, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "שיקגו", "population": 2693976, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "UY",
+      "name_he": "אורוגוואי",
+      "flag": "🇺🇾",
+      "cities": [
+        { "name_he": "מונטווידאו", "population": 1381000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סאלטו", "population": 124878, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "פייסנדו", "population": 82000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "UZ",
+      "name_he": "אוזבקיסטן",
+      "flag": "🇺🇿",
+      "cities": [
+        { "name_he": "טשקנט", "population": 2693383, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נמנגן", "population": 631660, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "סמרקנד", "population": 554370, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "VU",
+      "name_he": "ונואטו",
+      "flag": "🇻🇺",
+      "cities": [
+        { "name_he": "פורט וילה", "population": 51437, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "לונגאנוויל", "population": 13000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נלספורט", "population": 3000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "VE",
+      "name_he": "ונצואלה",
+      "flag": "🇻🇪",
+      "cities": [
+        { "name_he": "קראקס", "population": 2900000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "מראקאיבו", "population": 1891795, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "ולנסיה", "population": 1385083, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "VN",
+      "name_he": "וייטנאם",
+      "flag": "🇻🇳",
+      "cities": [
+        { "name_he": "עיר הו צ'י מין", "population": 9077158, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "האנוי", "population": 8435700, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "דה נאנג", "population": 1252000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "YE",
+      "name_he": "תימן",
+      "flag": "🇾🇪",
+      "cities": [
+        { "name_he": "סנעא", "population": 3937500, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "עדן", "population": 863000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "תעיז", "population": 615000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ZM",
+      "name_he": "זמביה",
+      "flag": "🇿🇲",
+      "cities": [
+        { "name_he": "לוסקה", "population": 2524000, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "נדולה", "population": 451246, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "קיטווה", "population": 400000, "year": 2022, "source": "Wikipedia" }
+      ]
+    },
+    {
+      "code": "ZW",
+      "name_he": "זימבבואה",
+      "flag": "🇿🇼",
+      "cities": [
+        { "name_he": "הרארה", "population": 1542813, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "בולאוויו", "population": 653337, "year": 2022, "source": "Wikipedia" },
+        { "name_he": "צ'יטונגווידזה", "population": 365026, "year": 2022, "source": "Wikipedia" }
+      ]
+    }
+  ]
+}
